@@ -7,8 +7,8 @@ async function setup() {
 createCanvas(windowWidth,windowHeight);
 background(0)
 
-  img = await loadImage("image/plume papier.png")
-  img2 = await loadImage("image/plume papier 2.png")
+  img = await loadImage("image/plumepapier.png")
+  img2 = await loadImage("image/plumepapier2.png")
 img3= await loadImage("image/pinceauaquarelle.png")
 ; 
  angleMode(DEGREES);
