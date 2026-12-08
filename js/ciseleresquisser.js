@@ -8,7 +8,7 @@ createCanvas(windowWidth,windowHeight);
 background(255,255,0)
 
   img = await loadImage("image/plumebrouillon.png")
-  img2 = await loadImage("image/plume brouillon 2.png")
+  img2 = await loadImage("image/plumebrouillon2.png")
 img3= await loadImage("image/pinceau6.png")
 ; 
  angleMode(DEGREES);
